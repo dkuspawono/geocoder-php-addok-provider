@@ -25,3 +25,5 @@ This provider provides [BAN (*Base Adresse Nationale*)](https://adresse.data.gou
 ## Usage
 
 See [Geocoder PHP README file](https://github.com/geocoder-php/Geocoder/blob/master/README.md).
+
+
